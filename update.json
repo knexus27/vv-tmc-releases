@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 22,
-  "latestVersionName": "1.4.9",
+  "latestVersionCode": 23,
+  "latestVersionName": "1.5.0",
   "minRequiredVersionCode": 1,
-  "apkDownloadUrl": "https://github.com/knexus27/vv-tmc-releases/releases/download/v1.4.9/app-release.apk",
-  "releaseNotes": "Мелкие доработки",
+  "apkDownloadUrl": "https://github.com/knexus27/vv-tmc-releases/releases/download/v1.5.0/app-release.apk",
+  "releaseNotes": "Различные исправления и улучшения",
   "enabled": true
 }
