@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 24,
-  "latestVersionName": "1.5.1",
+  "latestVersionCode": 25,
+  "latestVersionName": "1.5.2",
   "minRequiredVersionCode": 1,
-  "apkDownloadUrl": "https://github.com/knexus27/vv-tmc-releases/releases/download/v1.5.1/app-release.apk",
-  "releaseNotes": "Добавлен функционал выбора типа сумки. Улучшения UI",
+  "apkDownloadUrl": "https://github.com/knexus27/vv-tmc-releases/releases/download/v1.5.2/app-release.apk",
+  "releaseNotes": "Различные улучшения интерфейса.",
   "enabled": true
 }
